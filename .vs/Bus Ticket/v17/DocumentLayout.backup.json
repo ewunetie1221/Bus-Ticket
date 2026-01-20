@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\source\\repos\\Bus Ticket\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|c:\\users\\user\\source\\repos\\bus ticket\\bus ticket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|C:\\Users\\user\\source\\repos\\Bus Ticket\\bus ticket\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|C:\\Users\\user\\source\\repos\\Bus Ticket\\bus ticket\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|C:\\Users\\user\\source\\repos\\Bus Ticket\\bus ticket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|C:\\Users\\user\\source\\repos\\Bus Ticket\\bus ticket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|C:\\Users\\user\\source\\repos\\Bus Ticket\\bus ticket\\registerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\registerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|C:\\Users\\user\\source\\repos\\Bus Ticket\\bus ticket\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6BAB300F-2934-41A0-BF88-6BC027D895F6}|Bus Ticket\\Bus Ticket.csproj|solutionrelative:bus ticket\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Form1.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Form1.cs",
+              "RelativeToolTip": "Bus Ticket\\Form1.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAMwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:31:15.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RegisterForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\RegisterForm.Designer.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\RegisterForm.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\RegisterForm.Designer.cs",
+              "RelativeToolTip": "Bus Ticket\\RegisterForm.Designer.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwI0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:43:58.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Program.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Program.cs",
+              "RelativeToolTip": "Bus Ticket\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:38:16.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\RegisterForm.cs",
+              "RelativeToolTip": "Bus Ticket\\RegisterForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:36:11.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "Bus Ticket\\RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T06:36:08.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Form1.Designer.cs",
+              "RelativeToolTip": "Bus Ticket\\Form1.Designer.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwN8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T10:23:53.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Form1.cs",
+              "RelativeDocumentMoniker": "Bus Ticket\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\source\\repos\\Bus Ticket\\Bus Ticket\\Form1.cs [Design]",
+              "RelativeToolTip": "Bus Ticket\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T07:42:22.295Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
